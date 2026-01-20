@@ -1,0 +1,30 @@
+[
+    {
+        "website": "First example",
+        "section": "navbar",
+        "content": "",
+        "crawl_timestamp": "2026-01-19T14:36:31.889427",
+        "isActive": false
+    },
+    {
+        "website": "First example",
+        "section": "footer",
+        "content": "Domain\u00a0NamesRoot Zone Registry.INT Registry.ARPA RegistryIDN RepositoryNumber\u00a0ResourcesAbuse InformationProtocolsProtocol RegistriesTime Zone DatabaseAbout\u00a0UsNewsPerformanceExcellenceArchiveContact UsThe IANA functions coordinate the Internet\u2019s globally unique identifiers, and\n                are provided byPublic Technical Identifiers, an affiliate ofICANN.Privacy PolicyTerms of Service",
+        "crawl_timestamp": "2026-01-19T14:36:31.889427",
+        "isActive": true
+    },
+    {
+        "website": "First example",
+        "section": "homepage",
+        "content": "Example Domains Domains Protocols Numbers About Example Domains As described in RFC 2606 and RFC 6761 , a\nnumber of domains such as example.com and example.org are maintained\nfor documentation purposes. These domains may be used as illustrative\nexamples in documents without prior coordination with us. They are not\navailable for registration or transfer. We provide a web service on the example domain hosts to provide basic\ninformation on the purpose of the domain. These web services are\nprovided as best effort, but are not designed to support production\napplications. While incidental traffic for incorrectly configured\napplications is expected, please do not design applications that require\nthe example domains to have operating HTTP service. Further Reading IANA-managed Reserved Domains Last revised 2017-05-13. Domain\u00a0Names Root Zone Registry .INT Registry .ARPA Registry IDN Repository Number\u00a0Resources Abuse Information Protocols Protocol Registries Time Zone Database About\u00a0Us News Performance Excellence Archive Contact Us The IANA functions coordinate the Internet\u2019s globally unique identifiers, and\n                are provided by Public Technical Identifiers , an affiliate of ICANN . Privacy Policy Terms of Service",
+        "crawl_timestamp": "2026-01-19T14:36:31.889427",
+        "isActive": true
+    },
+    {
+        "website": "First example",
+        "section": "case_study",
+        "content": "",
+        "crawl_timestamp": "2026-01-19T14:36:31.889427",
+        "isActive": false
+    }
+]
